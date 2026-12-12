@@ -1,0 +1,16 @@
+{
+  "build": "uh3b-bd3bf6",
+  "stack": [
+    "python",
+    "javascript",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 483,
+  "rev": "5p93-c6fa"
+}
+# uy5ffd
