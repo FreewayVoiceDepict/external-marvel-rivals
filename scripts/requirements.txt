@@ -1,0 +1,5 @@
+# runtime pins for external-marvel-rivals (uh3b-bd3bf6)
+click>=8,<9
+rich
+# smex-3221
+# dga4ju
